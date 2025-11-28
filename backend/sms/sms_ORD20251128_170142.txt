@@ -1,0 +1,18 @@
+To: 0000000000
+Timestamp: 2025-11-28T17:01:45.546222
+
+GroceryHub Order Confirmation
+
+Hi Rajan Prajapati!
+
+Your order has been placed successfully.
+
+Order ID: ORD20251128_170142
+Items: 6
+Total: ₹670.00
+
+Delivery: 30-45 minutes
+
+Track your order: groceryhub.com/track/ORD20251128_170142
+
+Thank you for shopping with GroceryHub!

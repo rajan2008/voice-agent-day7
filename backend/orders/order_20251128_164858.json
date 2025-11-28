@@ -1,16 +1,17 @@
 {
-  "order_id": "ORD20251128_152447",
-  "timestamp": "2025-11-28T15:24:47.309122",
-  "customer_name": "Rajan",
+  "order_id": "ORD20251128_164858",
+  "timestamp": "2025-11-28T16:48:58.858862",
+  "customer_name": "Rajan P",
+  "customer_email": "rajanprajapati41190@gmail.com",
   "cart": {
     "items": [
       {
         "item_id": "banana",
         "name": "Bananas",
-        "quantity": 2,
+        "quantity": 1,
         "price": 50.0,
         "unit": "1 dozen",
-        "subtotal": 100.0
+        "subtotal": 50.0
       },
       {
         "item_id": "pasta_penne",
@@ -29,15 +30,15 @@
         "subtotal": 150.0
       },
       {
-        "item_id": "bread_white",
-        "name": "White Bread",
+        "item_id": "cheese_slice",
+        "name": "Cheese Slices",
         "quantity": 1,
-        "price": 40.0,
-        "unit": "loaf",
-        "subtotal": 40.0
+        "price": 140.0,
+        "unit": "200g",
+        "subtotal": 140.0
       }
     ],
-    "total": 385.0
+    "total": 435.0
   },
   "status": "placed"
 }

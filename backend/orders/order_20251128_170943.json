@@ -1,16 +1,17 @@
 {
-  "order_id": "ORD20251128_145504",
-  "timestamp": "2025-11-28T14:55:04.864024",
-  "customer_name": "Rajan",
+  "order_id": "ORD20251128_170943",
+  "timestamp": "2025-11-28T17:09:43.372430",
+  "customer_name": "Rajan Prajapati",
+  "customer_email": "rajanprajapati41191@gmail.com",
   "cart": {
     "items": [
       {
         "item_id": "rice_basmati",
         "name": "Basmati Rice",
-        "quantity": 1,
+        "quantity": 2,
         "price": 180.0,
         "unit": "1kg",
-        "subtotal": 180.0
+        "subtotal": 360.0
       },
       {
         "item_id": "pasta_penne",
@@ -31,37 +32,37 @@
       {
         "item_id": "cheese_slice",
         "name": "Cheese Slices",
-        "quantity": 2,
+        "quantity": 1,
         "price": 140.0,
         "unit": "200g",
-        "subtotal": 280.0
+        "subtotal": 140.0
       },
       {
-        "item_id": "biscuits_marie",
-        "name": "Marie Biscuits",
-        "quantity": 2,
-        "price": 30.0,
-        "unit": "200g",
-        "subtotal": 60.0
-      },
-      {
-        "item_id": "bread_white",
-        "name": "White Bread",
+        "item_id": "dal_moong",
+        "name": "Moong Dal",
         "quantity": 1,
-        "price": 40.0,
-        "unit": "loaf",
-        "subtotal": 40.0
+        "price": 140.0,
+        "unit": "1kg",
+        "subtotal": 140.0
       },
       {
-        "item_id": "butter",
-        "name": "Butter",
+        "item_id": "oil_sunflower",
+        "name": "Sunflower Oil",
         "quantity": 1,
-        "price": 55.0,
-        "unit": "100g",
-        "subtotal": 55.0
+        "price": 180.0,
+        "unit": "1L",
+        "subtotal": 180.0
+      },
+      {
+        "item_id": "salt",
+        "name": "Iodized Salt",
+        "quantity": 1,
+        "price": 20.0,
+        "unit": "1kg",
+        "subtotal": 20.0
       }
     ],
-    "total": 860.0
+    "total": 1085.0
   },
   "status": "placed"
 }

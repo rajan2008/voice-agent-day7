@@ -1,0 +1,25 @@
+{
+  "customers": [
+    {
+      "name": "Demo User",
+      "email": "demo@groceryhub.com",
+      "phone": "9876543210",
+      "password": "demo123",
+      "created_at": "2024-11-28T10:00:00"
+    },
+    {
+      "name": "Rajan P",
+      "email": "rajanprajapati41190@gmail.com",
+      "phone": "8511124078",
+      "password": "1111",
+      "created_at": "2025-11-28T16:47:15.375482"
+    },
+    {
+      "name": "Rajan Prajapati",
+      "email": "rajanprajapati41191@gmail.com",
+      "phone": "0000000000",
+      "password": "6969",
+      "created_at": "2025-11-28T16:59:59.038444"
+    }
+  ]
+}
