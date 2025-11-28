@@ -1,0 +1,18 @@
+{
+  "john@example.com": {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "1234",
+    "address": "123 Main Street, Mumbai",
+    "mobile": "9876543210",
+    "registered_at": "2024-01-15T10:30:00"
+  },
+  "priya@example.com": {
+    "name": "Priya Sharma",
+    "email": "priya@example.com", 
+    "password": "5678",
+    "address": "456 Park Avenue, Delhi",
+    "mobile": "9123456789",
+    "registered_at": "2024-01-20T14:15:00"
+  }
+}

@@ -1,0 +1,226 @@
+[{
+        "id": "bread_whole_wheat",
+        "name": "Whole Wheat Bread",
+        "category": "Bakery",
+        "price": 45.00,
+        "unit": "loaf",
+        "brand": "Harvest Gold",
+        "tags": ["vegetarian", "healthy"]
+    },
+    {
+        "id": "bread_white",
+        "name": "White Bread",
+        "category": "Bakery",
+        "price": 40.00,
+        "unit": "loaf",
+        "brand": "Modern",
+        "tags": ["vegetarian"]
+    },
+    {
+        "id": "milk_full_cream",
+        "name": "Full Cream Milk",
+        "category": "Dairy",
+        "price": 60.00,
+        "unit": "1L",
+        "brand": "Amul",
+        "tags": ["vegetarian", "dairy"]
+    },
+    {
+        "id": "milk_toned",
+        "name": "Toned Milk",
+        "category": "Dairy",
+        "price": 50.00,
+        "unit": "1L",
+        "brand": "Mother Dairy",
+        "tags": ["vegetarian", "dairy", "low-fat"]
+    },
+    {
+        "id": "eggs_brown",
+        "name": "Brown Eggs",
+        "category": "Dairy",
+        "price": 80.00,
+        "unit": "12 pieces",
+        "brand": "Keggs",
+        "tags": ["protein"]
+    },
+    {
+        "id": "butter",
+        "name": "Butter",
+        "category": "Dairy",
+        "price": 55.00,
+        "unit": "100g",
+        "brand": "Amul",
+        "tags": ["vegetarian", "dairy"]
+    },
+    {
+        "id": "peanut_butter",
+        "name": "Peanut Butter",
+        "category": "Spreads",
+        "price": 180.00,
+        "unit": "350g",
+        "brand": "Sundrop",
+        "tags": ["vegetarian", "protein"]
+    },
+    {
+        "id": "jam_mixed_fruit",
+        "name": "Mixed Fruit Jam",
+        "category": "Spreads",
+        "price": 120.00,
+        "unit": "500g",
+        "brand": "Kissan",
+        "tags": ["vegetarian", "sweet"]
+    },
+    {
+        "id": "pasta_penne",
+        "name": "Penne Pasta",
+        "category": "Groceries",
+        "price": 95.00,
+        "unit": "500g",
+        "brand": "Del Monte",
+        "tags": ["vegetarian"]
+    },
+    {
+        "id": "pasta_sauce",
+        "name": "Tomato Pasta Sauce",
+        "category": "Sauces",
+        "price": 150.00,
+        "unit": "400g",
+        "brand": "Kissan",
+        "tags": ["vegetarian", "italian"]
+    },
+    {
+        "id": "rice_basmati",
+        "name": "Basmati Rice",
+        "category": "Groceries",
+        "price": 180.00,
+        "unit": "1kg",
+        "brand": "India Gate",
+        "tags": ["vegetarian", "gluten-free"]
+    },
+    {
+        "id": "dal_moong",
+        "name": "Moong Dal",
+        "category": "Groceries",
+        "price": 140.00,
+        "unit": "1kg",
+        "brand": "Tata Sampann",
+        "tags": ["vegetarian", "protein", "gluten-free"]
+    },
+    {
+        "id": "chips_classic",
+        "name": "Classic Salted Chips",
+        "category": "Snacks",
+        "price": 20.00,
+        "unit": "50g",
+        "brand": "Lays",
+        "tags": ["vegetarian", "snack"]
+    },
+    {
+        "id": "biscuits_marie",
+        "name": "Marie Biscuits",
+        "category": "Snacks",
+        "price": 30.00,
+        "unit": "200g",
+        "brand": "Parle",
+        "tags": ["vegetarian", "snack"]
+    },
+    {
+        "id": "chocolate_bar",
+        "name": "Dairy Milk Chocolate",
+        "category": "Snacks",
+        "price": 50.00,
+        "unit": "55g",
+        "brand": "Cadbury",
+        "tags": ["vegetarian", "sweet"]
+    },
+    {
+        "id": "pizza_margherita",
+        "name": "Margherita Pizza",
+        "category": "Prepared Food",
+        "price": 250.00,
+        "unit": "1 pizza",
+        "brand": "FreshBite",
+        "tags": ["vegetarian", "italian", "ready-to-eat"]
+    },
+    {
+        "id": "sandwich_veg",
+        "name": "Veg Grilled Sandwich",
+        "category": "Prepared Food",
+        "price": 120.00,
+        "unit": "1 sandwich",
+        "brand": "FreshBite",
+        "tags": ["vegetarian", "ready-to-eat"]
+    },
+    {
+        "id": "cheese_slice",
+        "name": "Cheese Slices",
+        "category": "Dairy",
+        "price": 140.00,
+        "unit": "200g",
+        "brand": "Amul",
+        "tags": ["vegetarian", "dairy"]
+    },
+    {
+        "id": "tomato",
+        "name": "Fresh Tomatoes",
+        "category": "Vegetables",
+        "price": 40.00,
+        "unit": "1kg",
+        "brand": "Fresh Farm",
+        "tags": ["vegetarian", "fresh", "vegan"]
+    },
+    {
+        "id": "onion",
+        "name": "Fresh Onions",
+        "category": "Vegetables",
+        "price": 35.00,
+        "unit": "1kg",
+        "brand": "Fresh Farm",
+        "tags": ["vegetarian", "fresh", "vegan"]
+    },
+    {
+        "id": "potato",
+        "name": "Fresh Potatoes",
+        "category": "Vegetables",
+        "price": 30.00,
+        "unit": "1kg",
+        "brand": "Fresh Farm",
+        "tags": ["vegetarian", "fresh", "vegan"]
+    },
+    {
+        "id": "banana",
+        "name": "Bananas",
+        "category": "Fruits",
+        "price": 50.00,
+        "unit": "1 dozen",
+        "brand": "Fresh Farm",
+        "tags": ["vegetarian", "fresh", "vegan", "healthy"]
+    },
+    {
+        "id": "apple",
+        "name": "Apples",
+        "category": "Fruits",
+        "price": 180.00,
+        "unit": "1kg",
+        "brand": "Fresh Farm",
+        "tags": ["vegetarian", "fresh", "vegan", "healthy"]
+    },
+    {
+        "id": "oil_sunflower",
+        "name": "Sunflower Oil",
+        "category": "Cooking Essentials",
+        "price": 180.00,
+        "unit": "1L",
+        "brand": "Fortune",
+        "tags": ["vegetarian", "vegan"]
+    },
+    {
+        "id": "salt",
+        "name": "Iodized Salt",
+        "category": "Cooking Essentials",
+        "price": 20.00,
+        "unit": "1kg",
+        "brand": "Tata",
+        "tags": ["vegetarian", "vegan"]
+    }
+]

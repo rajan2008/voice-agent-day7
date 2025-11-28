@@ -1,0 +1,53 @@
+[
+  {
+    "id": "FC001",
+    "userName": "John Smith",
+    "securityIdentifier": "12345",
+    "cardEnding": "4242",
+    "cardType": "Visa",
+    "transactionName": "ABC Industry",
+    "transactionAmount": "$299.99",
+    "transactionTime": "December 15, 2024 at 3:45 PM",
+    "transactionLocation": "Online - China",
+    "transactionCategory": "e-commerce",
+    "transactionSource": "alibaba.com",
+    "status": "pending_review",
+    "securityQuestion": "What is your mother's maiden name?",
+    "securityAnswer": "Johnson",
+    "createdAt": "2024-12-15 15:45:00"
+  },
+  {
+    "id": "FC002",
+    "userName": "Sarah Wilson",
+    "securityIdentifier": "67890",
+    "cardEnding": "8765",
+    "cardType": "Mastercard",
+    "transactionName": "Luxury Watches Co",
+    "transactionAmount": "$1,299.00",
+    "transactionTime": "December 15, 2024 at 11:20 AM",
+    "transactionLocation": "New York, NY",
+    "transactionCategory": "retail",
+    "transactionSource": "luxurywatches.net",
+    "status": "pending_review",
+    "securityQuestion": "What city were you born in?",
+    "securityAnswer": "Chicago",
+    "createdAt": "2024-12-15 11:20:00"
+  },
+  {
+    "id": "FC003",
+    "userName": "Mike Johnson",
+    "securityIdentifier": "54321",
+    "cardEnding": "1234",
+    "cardType": "Visa",
+    "transactionName": "Tech Gadgets Store",
+    "transactionAmount": "$599.50",
+    "transactionTime": "December 15, 2024 at 9:15 AM",
+    "transactionLocation": "Los Angeles, CA",
+    "transactionCategory": "electronics",
+    "transactionSource": "techgadgets.com",
+    "status": "pending_review",
+    "securityQuestion": "What was your first pet's name?",
+    "securityAnswer": "Buddy",
+    "createdAt": "2024-12-15 09:15:00"
+  }
+]

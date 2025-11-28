@@ -1,0 +1,51 @@
+{
+  "order_id": "ORD20251128_144209",
+  "timestamp": "2025-11-28T14:42:09.844472",
+  "customer_name": "Rajan",
+  "cart": {
+    "items": [
+      {
+        "item_id": "peanut_butter",
+        "name": "Peanut Butter",
+        "quantity": 1,
+        "price": 180.0,
+        "unit": "350g",
+        "subtotal": 180.0
+      },
+      {
+        "item_id": "pasta_penne",
+        "name": "Penne Pasta",
+        "quantity": 1,
+        "price": 95.0,
+        "unit": "500g",
+        "subtotal": 95.0
+      },
+      {
+        "item_id": "pasta_sauce",
+        "name": "Tomato Pasta Sauce",
+        "quantity": 1,
+        "price": 150.0,
+        "unit": "400g",
+        "subtotal": 150.0
+      },
+      {
+        "item_id": "cheese_slice",
+        "name": "Cheese Slices",
+        "quantity": 1,
+        "price": 140.0,
+        "unit": "200g",
+        "subtotal": 140.0
+      },
+      {
+        "item_id": "banana",
+        "name": "Bananas",
+        "quantity": 1,
+        "price": 50.0,
+        "unit": "1 dozen",
+        "subtotal": 50.0
+      }
+    ],
+    "total": 615.0
+  },
+  "status": "placed"
+}

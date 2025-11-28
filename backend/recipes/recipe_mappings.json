@@ -1,0 +1,38 @@
+{
+    "recipes": [{
+            "name": "peanut butter sandwich",
+            "keywords": ["peanut butter sandwich", "pb sandwich", "peanut sandwich"],
+            "items": ["bread_whole_wheat", "peanut_butter"]
+        },
+        {
+            "name": "jam sandwich",
+            "keywords": ["jam sandwich", "fruit sandwich"],
+            "items": ["bread_white", "jam_mixed_fruit", "butter"]
+        },
+        {
+            "name": "cheese sandwich",
+            "keywords": ["cheese sandwich", "grilled cheese"],
+            "items": ["bread_white", "cheese_slice", "butter"]
+        },
+        {
+            "name": "pasta for two",
+            "keywords": ["pasta", "pasta for two", "pasta for 2", "italian pasta"],
+            "items": ["pasta_penne", "pasta_sauce", "cheese_slice"]
+        },
+        {
+            "name": "dal rice",
+            "keywords": ["dal rice", "dal chawal", "rice and dal"],
+            "items": ["rice_basmati", "dal_moong", "oil_sunflower", "salt"]
+        },
+        {
+            "name": "breakfast combo",
+            "keywords": ["breakfast", "morning breakfast", "breakfast combo"],
+            "items": ["bread_whole_wheat", "eggs_brown", "milk_full_cream", "butter"]
+        },
+        {
+            "name": "snack time",
+            "keywords": ["snack", "snacks", "evening snacks", "tea time snacks"],
+            "items": ["biscuits_marie", "chips_classic", "chocolate_bar"]
+        }
+    ]
+}

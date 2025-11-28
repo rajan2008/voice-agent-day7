@@ -1,0 +1,51 @@
+{
+  "order_id": "ORD20251128_151535",
+  "timestamp": "2025-11-28T15:15:35.802684",
+  "customer_name": "Rajan",
+  "cart": {
+    "items": [
+      {
+        "item_id": "rice_basmati",
+        "name": "Basmati Rice",
+        "quantity": 2,
+        "price": 180.0,
+        "unit": "1kg",
+        "subtotal": 360.0
+      },
+      {
+        "item_id": "pasta_penne",
+        "name": "Penne Pasta",
+        "quantity": 1,
+        "price": 95.0,
+        "unit": "500g",
+        "subtotal": 95.0
+      },
+      {
+        "item_id": "pasta_sauce",
+        "name": "Tomato Pasta Sauce",
+        "quantity": 1,
+        "price": 150.0,
+        "unit": "400g",
+        "subtotal": 150.0
+      },
+      {
+        "item_id": "cheese_slice",
+        "name": "Cheese Slices",
+        "quantity": 2,
+        "price": 140.0,
+        "unit": "200g",
+        "subtotal": 280.0
+      },
+      {
+        "item_id": "bread_white",
+        "name": "White Bread",
+        "quantity": 1,
+        "price": 40.0,
+        "unit": "loaf",
+        "subtotal": 40.0
+      }
+    ],
+    "total": 925.0
+  },
+  "status": "placed"
+}

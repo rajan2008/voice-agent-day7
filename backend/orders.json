@@ -1,0 +1,66 @@
+{
+  "ORD_12345": {
+    "order_id": "ORD_12345",
+    "customer_name": "John Doe",
+    "customer_email": "john@example.com",
+    "items": [
+      {
+        "name": "Whole Wheat Bread",
+        "price": 45,
+        "quantity": 2,
+        "unit": "loaf",
+        "category": "groceries",
+        "tags": ["healthy"]
+      },
+      {
+        "name": "Fresh Milk",
+        "price": 60,
+        "quantity": 1,
+        "unit": "1L",
+        "category": "groceries", 
+        "tags": ["dairy"]
+      }
+    ],
+    "subtotal": 150,
+    "delivery_charge": 50,
+    "discount": 0,
+    "total": 200,
+    "delivery_address": "123 Main Street, Mumbai",
+    "mobile": "9876543210",
+    "status": "delivered",
+    "created_at": "2024-01-15T15:30:00",
+    "last_updated": "2024-01-15T18:45:00"
+  },
+  "ORD_67890": {
+    "order_id": "ORD_67890", 
+    "customer_name": "Priya Sharma",
+    "customer_email": "priya@example.com",
+    "items": [
+      {
+        "name": "Basmati Rice",
+        "price": 150,
+        "quantity": 2,
+        "unit": "1kg",
+        "category": "groceries",
+        "tags": ["carbs"]
+      },
+      {
+        "name": "Cooking Oil",
+        "price": 90,
+        "quantity": 1,
+        "unit": "500ml",
+        "category": "groceries",
+        "tags": ["cooking"]
+      }
+    ],
+    "subtotal": 390,
+    "delivery_charge": 50,
+    "discount": 0,
+    "total": 440,
+    "delivery_address": "456 Park Avenue, Delhi",
+    "mobile": "9123456789",
+    "status": "preparing",
+    "created_at": "2024-01-20T12:15:00",
+    "last_updated": "2024-01-20T13:30:00"
+  }
+}

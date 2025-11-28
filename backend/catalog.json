@@ -1,0 +1,60 @@
+{
+    "categories": {
+        "groceries": {
+            "name": "Groceries",
+            "items": {
+                "bread": { "name": "Whole Wheat Bread", "price": 45, "unit": "loaf", "tags": ["healthy"] },
+                "milk": { "name": "Fresh Milk", "price": 60, "unit": "1L", "tags": ["dairy"] },
+                "eggs": { "name": "Farm Eggs", "price": 80, "unit": "dozen", "tags": ["protein"] },
+                "butter": { "name": "Butter", "price": 120, "unit": "200g", "tags": ["dairy"] },
+                "cheese": { "name": "Cheddar Cheese", "price": 200, "unit": "250g", "tags": ["dairy"] },
+                "tomatoes": { "name": "Fresh Tomatoes", "price": 40, "unit": "kg", "tags": ["vegetable", "fresh"] },
+                "onions": { "name": "Red Onions", "price": 30, "unit": "kg", "tags": ["vegetable"] },
+                "pasta": { "name": "Penne Pasta", "price": 85, "unit": "500g", "tags": ["carbs"] },
+                "rice": { "name": "Basmati Rice", "price": 150, "unit": "1kg", "tags": ["carbs"] },
+                "oil": { "name": "Cooking Oil", "price": 90, "unit": "500ml", "tags": ["cooking"] },
+                "salt": { "name": "Table Salt", "price": 20, "unit": "1kg", "tags": ["seasoning"] }
+            }
+        },
+        "snacks": {
+            "name": "Snacks",
+            "items": {
+                "chips": { "name": "Potato Chips", "price": 25, "unit": "pack", "tags": ["crispy"] },
+                "cookies": { "name": "Chocolate Cookies", "price": 40, "unit": "pack", "tags": ["sweet"] },
+                "nuts": { "name": "Mixed Nuts", "price": 180, "unit": "200g", "tags": ["healthy", "protein"] },
+                "chocolate": { "name": "Dark Chocolate", "price": 95, "unit": "100g", "tags": ["sweet"] },
+                "biscuits": { "name": "Tea Biscuits", "price": 35, "unit": "pack", "tags": ["sweet"] }
+            }
+        },
+        "prepared": {
+            "name": "Prepared Food",
+            "items": {
+                "pizza": { "name": "Margherita Pizza", "price": 350, "unit": "large", "tags": ["hot", "cheese"] },
+                "sandwich": { "name": "Grilled Sandwich", "price": 120, "unit": "piece", "tags": ["hot"] },
+                "burger": { "name": "Veg Burger", "price": 180, "unit": "piece", "tags": ["hot", "vegan"] },
+                "salad": { "name": "Garden Salad", "price": 140, "unit": "bowl", "tags": ["healthy", "fresh", "vegan"] },
+                "soup": { "name": "Tomato Soup", "price": 80, "unit": "bowl", "tags": ["hot", "healthy"] }
+            }
+        }
+    },
+    "recipes": {
+        "pasta": ["pasta", "tomatoes", "cheese", "onions"],
+        "sandwich": ["bread", "butter", "cheese", "tomatoes"],
+        "pizza": ["pizza"],
+        "salad": ["tomatoes", "onions", "cheese"],
+        "breakfast": ["bread", "eggs", "butter", "milk"],
+        "omelet": ["eggs", "cheese", "onions", "butter"],
+        "toast": ["bread", "butter"],
+        "snack": ["chips", "cookies", "nuts"],
+        "dessert": ["cookies", "chocolate"],
+        "dairy": ["milk", "cheese", "butter"],
+        "vegetables": ["tomatoes", "onions"],
+        "carbs": ["bread", "pasta", "rice"],
+        "protein": ["eggs", "nuts", "cheese"],
+        "cooking": ["oil", "salt", "onions", "tomatoes"],
+        "tea time": ["biscuits", "milk"],
+        "quick meal": ["bread", "butter", "cheese"],
+        "healthy meal": ["salad", "soup", "nuts"],
+        "comfort food": ["pizza", "burger", "chips"]
+    }
+}
